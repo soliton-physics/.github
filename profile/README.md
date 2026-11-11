@@ -11,7 +11,7 @@
 
 | Repository | What it is |
 | --- | --- |
-| [soliton](https://github.com/soliton-physics/soliton) | The engine: spectral solvers for nonlinear waves, with Python and WebAssembly bindings |
+| [soliton](https://github.com/soliton-physics/soliton) | The engine: planar mechanics and spectral wave solvers, with Python and WebAssembly bindings |
 | [playground](https://github.com/soliton-physics/playground) | Interactive simulations in the browser, [live here](https://soliton-playground.vercel.app/) |
 | [docs](https://github.com/soliton-physics/docs) | Intuition, mathematics and numerics side by side, [read here](https://soliton-docs.vercel.app/) |
 
@@ -25,5 +25,5 @@ Every explanation runs the real thing in your browser.
 
 - Curious? [What is a soliton?](https://soliton-docs.vercel.app/start/what-is-a-soliton/)
 - Want to play? [Open the playground](https://soliton-playground.vercel.app/)
-- Want to compute? `pip`-less for now: build the Python package from [soliton](https://github.com/soliton-physics/soliton#python)
+- Want to compute? `pip install soliton-physics` for Python, `npm install @soliton-physics/engine` for the browser
 - Want to help? Pick something from the [roadmap](https://soliton-docs.vercel.app/roadmap/)
