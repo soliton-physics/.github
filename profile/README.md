@@ -2,28 +2,27 @@
   <img src="https://raw.githubusercontent.com/soliton-physics/.github/main/logo/soliton.svg" width="140" alt="Soliton Physics">
 </p>
 
-<h1 align="center">Soliton Physics</h1>
+# Soliton Physics
 
-<p align="center">
-  A research-grade, educational physics engine.<br>
-  One validated Rust core. Python for research. WebAssembly for everyone. Docs with live simulations.
-</p>
+**Real physics you can play with.**
 
-| Repository | What it is |
-| --- | --- |
-| [soliton](https://github.com/soliton-physics/soliton) | The engine: planar mechanics and spectral wave solvers, with Python and WebAssembly bindings |
-| [playground](https://github.com/soliton-physics/playground) | Interactive simulations in the browser, [live here](https://soliton-playground.vercel.app/) |
-| [docs](https://github.com/soliton-physics/docs) | Intuition, mathematics and numerics side by side, [read here](https://soliton-docs.vercel.app/) |
+Explore 175 free physics simulations for class 11 and 12, right in your browser. No login needed. You can also build your own worlds and circuits.
 
-## Why
+| | |
+|---|---|
+| **[Playground](https://solitonplay.com/play)** | Change things and see what happens |
+| **[All simulations](https://solitonplay.com/sim)** | Find them by class and chapter |
+| **[Docs](https://docs.solitonplay.com)** | Explanations with live simulations |
 
-Physics simulation is usually either a research code nobody can read or a toy nobody can trust.
-We want the same engine to be both citeable and playable. Every solver is validated against exact solutions.
-Every explanation runs the real thing in your browser.
+## For developers
 
-## Start
+Use the same physics engine in your own projects. **It's free for non-commercial use**; please read the [licence details](https://docs.solitonplay.com/start/install/).
 
-- Curious? [What is a soliton?](https://soliton-docs.vercel.app/start/what-is-a-soliton/)
-- Want to play? [Open the playground](https://soliton-playground.vercel.app/)
-- Want to compute? `pip install soliton-physics` for Python, `npm install @soliton-physics/engine` for the browser
-- Want to help? Pick something from the [roadmap](https://soliton-docs.vercel.app/roadmap/)
+- **JavaScript:** `npm install @soliton-physics/engine` ([npm](https://www.npmjs.com/package/@soliton-physics/engine))
+- **Python:** `pip install soliton-physics` ([PyPI](https://pypi.org/project/soliton-physics/))
+
+See [how we test the engine](https://docs.solitonplay.com/numerics/validation/).
+
+## Contact
+
+For questions, ideas or help using Soliton in class, email **support@solitonplay.com**.
